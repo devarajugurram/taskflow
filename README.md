@@ -1,6 +1,5 @@
 # TaskFlow — Full Stack Task Management & Analytics
 
-A full-stack mini project built for the assignment requirements.
 
 ## Stack
 
@@ -44,7 +43,6 @@ Install:
 - Docker Desktop (recommended for local MongoDB)
 - Git
 
-You can also use MongoDB Atlas instead of Docker.
 
 ## Project Structure
 
@@ -123,11 +121,6 @@ Backend:
 http://localhost:5000
 ```
 
-Health check:
-
-```text
-http://localhost:5000/api/health
-```
 
 ## 3. Frontend setup
 
@@ -163,7 +156,7 @@ http://localhost:5173
 ```env
 PORT=5000
 MONGO_URI=mongodb://127.0.0.1:27017/taskflow
-JWT_SECRET=replace_this_with_a_long_random_secret
+JWT_SECRET=change_this_to_a_long_random_secret
 CLIENT_URL=http://localhost:5173
 NODE_ENV=development
 ```
@@ -257,17 +250,6 @@ Frontend:
 npm run dev
 npm run build
 npm run preview
-```
-
-## Suggested Git workflow
-
-```bash
-git init
-git add .
-git commit -m "Initial TaskFlow project"
-git branch -M main
-git remote add origin YOUR_GITHUB_REPOSITORY_URL
-git push -u origin main
 ```
 
 ## Assignment checklist
